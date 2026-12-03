@@ -35,3 +35,8 @@ footer{margin-top:32px;padding:16px 0;border-top:1px solid var(--line);color:var
 .ad-side{height:600px;position:sticky;top:16px}
 .ad.is-live{border:0;background:none}
 @media(min-width:900px){.layout{display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:36px;align-items:start}.layout.no-side{grid-template-columns:minmax(0,1fr)}.side{display:block}.ad-top{height:90px}.ad-inline{height:250px}h1{font-size:38px}}
+
+/* Ads off: hide empty ad boxes. They show again automatically when ads.js marks a box .is-live. */
+.ad:not(.is-live){display:none}
+.layout:not(:has(.is-live)){display:block}
+.side:not(:has(.is-live)){display:none}
